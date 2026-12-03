@@ -1,5 +1,6 @@
 
 # Lab 3
+# Author: Marcelo Cruz 
 # Program: Country Splitter
 # Description: Read country_full.csv and create
 # a separate CSV file for each region.
